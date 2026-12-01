@@ -1,0 +1,5 @@
+test_battery,average_actual_loss_ah,average_guess_error_ah,simple_rule_error_ah,linear_regression_error_ah
+B0005,0.2347,0.0288,0.1582,0.0371
+B0006,0.3427,0.1170,0.1754,0.1048
+B0007,0.2148,0.0535,0.1285,0.0461
+B0018,0.2276,0.0402,0.0977,0.1347
